@@ -1,0 +1,177 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  width: 90%;
+  max-width: 900px;
+  margin: 35px auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.connection {
+  padding: 9px 14px;
+  background: #dcfce7;
+  color: #15803d;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.card {
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card p {
+  margin: 0 0 12px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.blue {
+  background: #dbeafe;
+}
+
+.green {
+  background: #dcfce7;
+}
+
+.orange {
+  background: #ffedd5;
+}
+
+.purple {
+  background: #ede9fe;
+}
+
+.control {
+  margin-top: 25px;
+  padding: 24px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.control h2 {
+  margin-top: 0;
+}
+
+#modeText {
+  color: #64748b;
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+.btn-blue {
+  background: #2563eb;
+}
+
+.btn-dark {
+  background: #475569;
+}
+
+.btn-green {
+  background: #16a34a;
+}
+
+.btn-red {
+  background: #dc2626;
+}
+
+.btn.active {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.message {
+  margin-top: 18px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+footer {
+  margin: 25px 0;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    width: 92%;
+    margin: 20px auto;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
