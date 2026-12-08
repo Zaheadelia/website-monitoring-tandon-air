@@ -72,7 +72,7 @@ ESP32 berfungsi sebagai server HTTP, sedangkan website berfungsi sebagai klien y
 
 Contoh alamat ESP32:
 
-"http://10.160.52.127"
+""
 
 Endpoint yang Digunakan
 
@@ -123,7 +123,7 @@ Pastikan perangkat sudah memiliki:
 
 Buka file "src/main.js", kemudian sesuaikan alamat ESP32 pada konfigurasi:
 
-"const ESP32_URL = "http://10.160.52.127";"
+"const ESP32_URL = "";"
 
 Ganti alamat tersebut apabila IP ESP32 berubah.
 
