@@ -1,7 +1,7 @@
 import "./style.css";
 
 const app = document.querySelector("#app");
-const ESP32_URL = "http://10.160.52.127";
+const ESP32_URL = "";
 
 app.innerHTML = `
   <div class="dashboard">
