@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-const char* ssid = "A55 Mah";
-const char* password = "mahdilllah";
+const char* ssid = "Nama Wifi";
+const char* password = "Pw Wifi";
 
 #define TRIG_PIN 14
 #define ECHO_PIN 27
